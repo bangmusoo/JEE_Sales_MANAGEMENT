@@ -1,54 +1,3 @@
-<a href="https://github.com/walidbosso/JEE_Sales_MANAGEMENT">
-
-![](https://socialify.git.ci/walidbosso/JEE_Sales_MANAGEMENT/image?description=1&font=Source%20Code%20Pro&forks=1&issues=1&language=1&name=1&owner=1&pattern=Formal%20Invitation&pulls=1&stargazers=1&theme=Auto)
-
-</a> 
-
-<p align="center">
-<a href="https://github.com/walidbosso/JEE_Sales_MANAGEMENT">
-<img src="https://raw.githubusercontent.com/khoa083/khoa/main/Khoa_ne/img/Rainbow.gif" width="60%"/> 
-
-<div align="center">
-  
-  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=walidbosso&data=followers,repositories,stars,commits&theme=nautilus)](https://github.com/walidbosso/JEE_Sales_MANAGEMENT)
-
-
-  <p align="center">
-<a href="https://github.com/walidbosso/JEE_Sales_MANAGEMENT">
-<img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fwalidbosso%2FJEE_Sales_MANAGEMENT&label=Project%20views&countColor=%23263759&style=flat-square&labelStyle=none" /></a>
-</p>
-
-<a href="https://github.com/walidbosso/JEE_Sales_MANAGEMENT">
-  <img src="https://raw.githubusercontent.com/khoa083/khoa/main/Khoa_ne/img/Rainbow.gif" width="60%"/>
-  <a/>
-</a>
-
-</p>
-
-
-<!--
-  ![GitHub followers](https://img.shields.io/github/followers/walidbosso)
-![GitHub User's stars](https://img.shields.io/github/stars/walidbosso)
-![GitHub forks](https://img.shields.io/github/forks/walidbosso/JEE_Sales_MANAGEMENT?style=social)
-![GitHub Repo stars](https://img.shields.io/github/stars/walidbosso/JEE_Sales_MANAGEMENT?style=social)
-![GitHub watchers](https://img.shields.io/github/watchers/walidbosso/JEE_Sales_MANAGEMENT?style=social)
-
-![GitHub issues](https://img.shields.io/github/issues/walidbosso/JEE_Sales_MANAGEMENT?style=social)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/walidbosso/JEE_Sales_MANAGEMENT?style=social)
-![GitHub Discussions](https://img.shields.io/github/discussions/walidbosso/JEE_Sales_MANAGEMENT?style=social)
-
-![GitHub commit activity (branch)](https://img.shields.io/github/commit-activity/t/walidbosso/JEE_Sales_MANAGEMENT)
-![GitHub commit activity (branch)](https://img.shields.io/github/commit-activity/y/walidbosso/JEE_Sales_MANAGEMENT)
-![GitHub commit activity (branch)](https://img.shields.io/github/commit-activity/m/walidbosso/JEE_Sales_MANAGEMENT)
-![GitHub commit activity (branch)](https://img.shields.io/github/commit-activity/w/walidbosso/JEE_Sales_MANAGEMENT)
-
-![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/walidbosso/JEE_Sales_MANAGEMENT)
-![GitHub repo file count (file type)](https://img.shields.io/github/directory-file-count/walidbosso/JEE_Sales_MANAGEMENT)
-![GitHub repo size](https://img.shields.io/github/repo-size/walidbosso/JEE_Sales_MANAGEMENT)
-
-![GitHub top language](https://img.shields.io/github/languages/top/walidbosso/JEE_Sales_MANAGEMENT)-->
-
-  </div>
 
 <div align="center">
   
@@ -114,7 +63,7 @@ We welcome contributions to enhance the functionality and features of this e-com
 <div align="center">
   
 ----------------------
-> >  <br/> &copy; *by Walid BOUSSOU*   🇲🇦 😄 <br/>  
+> >  <br/> &copy; *by Explo* <br/>  
 ----------------------
 
 <details open disabled>
@@ -126,7 +75,7 @@ We welcome contributions to enhance the functionality and features of this e-com
 
 <div align="center">
 
-[![Stargazers repo roster for @walidbosso/JEE_Sales_MANAGEMENT](http://reporoster.com/stars/dark/walidbosso/JEE_Sales_MANAGEMENT)](https://github.com/walidbosso/JEE_Sales_MANAGEMENT/stargazers)
+[![Stargazers repo roster for @ExploAi/JEE_Sales_MANAGEMENT](http://reporoster.com/stars/dark/ExploAi/JEE_Sales_MANAGEMENT)](https://github.com/ExploAi/JEE_Sales_MANAGEMENT/stargazers)
 
 
 
@@ -136,14 +85,14 @@ We welcome contributions to enhance the functionality and features of this e-com
 
 <div align="center" >
 
-[![Forkers repo roster for @walidbosso/JEE_Sales_MANAGEMENT](http://reporoster.com/forks/dark/walidbosso/JEE_Sales_MANAGEMENT)](https://github.com/walidbosso/JEE_Sales_MANAGEMENT/network/members)
+[![Forkers repo roster for @ExploAi/JEE_Sales_MANAGEMENT](http://reporoster.com/forks/dark/ExploAi/JEE_Sales_MANAGEMENT)](https://github.com/ExploAi/JEE_Sales_MANAGEMENT/network/members)
 
 </div>
 
 ## Contributors
 
-<a href = "https://github.com/walidbosso">
-  <img src = "https://contrib.rocks/image?repo=walidbosso/JEE_Sales_MANAGEMENT"/>
+<a href = "https://github.com/ExploAi">
+  <img src = "https://contrib.rocks/image?repo=ExploAi/JEE_Sales_MANAGEMENT"/>
 </a>
 
 
@@ -153,37 +102,29 @@ We welcome contributions to enhance the functionality and features of this e-com
 <div align="center">
 
 
-![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/walidbosso/JEE_Sales_MANAGEMENT?style=social)
+![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/ExploAi/JEE_Sales_MANAGEMENT?style=social)
 
 </div>
 <div align="center">
 
-![GitHub License](https://img.shields.io/github/license/walidbosso/JEE_Sales_MANAGEMENT?style=social)
+![GitHub License](https://img.shields.io/github/license/ExploAi/JEE_Sales_MANAGEMENT?style=social)
 
-<a href="https://www.buymeacoffee.com/walidbosso"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=☕&slug=walidbosso&button_colour=5F7FFF&font_colour=ffffff&font_family=Poppins&outline_colour=000000&coffee_colour=FFDD00" /></a>
+<a href="https://www.buymeacoffee.com/ExploAi"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=☕&slug=ExploAi&button_colour=5F7FFF&font_colour=ffffff&font_family=Poppins&outline_colour=000000&coffee_colour=FFDD00" /></a>
 
 
 </div>
 
-<a href = "https://github.com/walidbosso">
-  <img src = "https://github.com/walidbosso/Python-GUI/blob/main/border.gif" width="100%"/>
+<a href = "https://github.com/ExploAi">
+  <img src = "https://github.com/ExploAi/Python-GUI/blob/main/border.gif" width="100%"/>
 </a>
 
-<a href = "https://github.com/walidbosso">
-  <img src = "https://github.com/walidbosso/Python-GUI/blob/main/ciber-coding.gif" width="100%"/>
+<a href = "https://github.com/ExploAi">
+  <img src = "https://github.com/ExploAi/Python-GUI/blob/main/ciber-coding.gif" width="100%"/>
 </a>
 
-<a href = "https://github.com/walidbosso">
-  <img src = "https://github.com/walidbosso/Python-GUI/blob/main/border.gif" width="100%"/>
+<a href = "https://github.com/ExploAi">
+  <img src = "https://github.com/ExploAi/Python-GUI/blob/main/border.gif" width="100%"/>
 </a>
 
 <!--?style=flat&logoColor=green&labelColor=blue&color=green&label=Fork&maxAge=2592000-->
-
-𝚂𝚑𝚘𝚠 𝚜𝚘𝚖𝚎 💙 𝚋𝚢 𝚜𝚝𝚊𝚛𝚛𝚒𝚗𝚐 ⭐ 𝚝𝚑𝚎 𝚛𝚎𝚙𝚘𝚜𝚒𝚝𝚘𝚛𝚢!
-
-<br/>
-<p align="center"><a href="#"><img src="https://img.shields.io/badge/Back%20to%20top--lightgrey?style=social" alt="Back to top" height="20"/></a></p>
-<p ><a href="#top"><img src="https://img.shields.io/static/v1?label&message=Back+to+Top&color=0b6ab3&style=flat&logo=java" alt="Back to Top" align="center" /></a></p>
-
-
 
