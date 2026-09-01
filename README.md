@@ -63,7 +63,7 @@ We welcome contributions to enhance the functionality and features of this e-com
 <div align="center">
   
 ----------------------
-> >  <br/> &copy; *by Explo* <br/>  
+> >  <br/> &copy; *by METE Research* <br/>  
 ----------------------
 
 <details open disabled>
@@ -75,7 +75,7 @@ We welcome contributions to enhance the functionality and features of this e-com
 
 <div align="center">
 
-[![Stargazers repo roster for @ExploAi/JEE_Sales_MANAGEMENT](http://reporoster.com/stars/dark/ExploAi/JEE_Sales_MANAGEMENT)](https://github.com/ExploAi/JEE_Sales_MANAGEMENT/stargazers)
+[![Stargazers repo roster for @METE Research/JEE_Sales_MANAGEMENT](http://reporoster.com/stars/dark/METEResearch/JEE_Sales_MANAGEMENT)](https://github.com/METEResearch/JEE_Sales_MANAGEMENT/stargazers)
 
 
 
@@ -85,14 +85,14 @@ We welcome contributions to enhance the functionality and features of this e-com
 
 <div align="center" >
 
-[![Forkers repo roster for @ExploAi/JEE_Sales_MANAGEMENT](http://reporoster.com/forks/dark/ExploAi/JEE_Sales_MANAGEMENT)](https://github.com/ExploAi/JEE_Sales_MANAGEMENT/network/members)
+[![Forkers repo roster for @METE Research/JEE_Sales_MANAGEMENT](http://reporoster.com/forks/dark/METEResearch/JEE_Sales_MANAGEMENT)](https://github.com/METEResearch/JEE_Sales_MANAGEMENT/network/members)
 
 </div>
 
 ## Contributors
 
-<a href = "https://github.com/ExploAi">
-  <img src = "https://contrib.rocks/image?repo=ExploAi/JEE_Sales_MANAGEMENT"/>
+<a href = "https://github.com/METEResearch">
+  <img src = "https://contrib.rocks/image?repo=METEResearch/JEE_Sales_MANAGEMENT"/>
 </a>
 
 
@@ -102,28 +102,28 @@ We welcome contributions to enhance the functionality and features of this e-com
 <div align="center">
 
 
-![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/ExploAi/JEE_Sales_MANAGEMENT?style=social)
+![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/METEResearch/JEE_Sales_MANAGEMENT?style=social)
 
 </div>
 <div align="center">
 
-![GitHub License](https://img.shields.io/github/license/ExploAi/JEE_Sales_MANAGEMENT?style=social)
+![GitHub License](https://img.shields.io/github/license/METEResearch/JEE_Sales_MANAGEMENT?style=social)
 
-<a href="https://www.buymeacoffee.com/ExploAi"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=☕&slug=ExploAi&button_colour=5F7FFF&font_colour=ffffff&font_family=Poppins&outline_colour=000000&coffee_colour=FFDD00" /></a>
+<a href="https://www.buymeacoffee.com/METE Research"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=☕&slug=METE Research&button_colour=5F7FFF&font_colour=ffffff&font_family=Poppins&outline_colour=000000&coffee_colour=FFDD00" /></a>
 
 
 </div>
 
-<a href = "https://github.com/ExploAi">
-  <img src = "https://github.com/ExploAi/Python-GUI/blob/main/border.gif" width="100%"/>
+<a href = "https://github.com/METEResearch">
+  <img src = "https://github.com/METEResearch/Python-GUI/blob/main/border.gif" width="100%"/>
 </a>
 
-<a href = "https://github.com/ExploAi">
-  <img src = "https://github.com/ExploAi/Python-GUI/blob/main/ciber-coding.gif" width="100%"/>
+<a href = "https://github.com/METEResearch">
+  <img src = "https://github.com/METEResearch/Python-GUI/blob/main/ciber-coding.gif" width="100%"/>
 </a>
 
-<a href = "https://github.com/ExploAi">
-  <img src = "https://github.com/ExploAi/Python-GUI/blob/main/border.gif" width="100%"/>
+<a href = "https://github.com/METEResearch">
+  <img src = "https://github.com/METEResearch/Python-GUI/blob/main/border.gif" width="100%"/>
 </a>
 
 <!--?style=flat&logoColor=green&labelColor=blue&color=green&label=Fork&maxAge=2592000-->
